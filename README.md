@@ -151,6 +151,44 @@ Sample response:
 }
 ```
 
+Actual API response example:
+
+```json
+{
+  "optimization_strategy": "maximize_sharpe_ratio",
+  "allocation_changes": [
+    {
+      "ticker": "SPY",
+      "security_name": "State Street SPDR S&P 500 ETF Trust",
+      "current_weight": 25,
+      "optimized_weight": 40,
+      "change": 15
+    },
+    {
+      "ticker": "AGG",
+      "security_name": "iShares Core US Aggregate Bond ETF",
+      "current_weight": 25,
+      "optimized_weight": 35.1946,
+      "change": 10.1946
+    },
+    {
+      "ticker": "GLD",
+      "security_name": "SPDR Gold Shares",
+      "current_weight": 25,
+      "optimized_weight": 19.8054,
+      "change": -5.1946
+    },
+    {
+      "ticker": "IEFA",
+      "security_name": "iShares Core MSCI EAFE ETF",
+      "current_weight": 25,
+      "optimized_weight": 5,
+      "change": -20
+    }
+  ]
+}
+```
+
 ## Strategies
 
 - `equal_weight`: assigns `1 / N` to each asset.
@@ -192,7 +230,21 @@ docker run --rm -p 8000:8000 portfolio-optimizer
 
 ## Screenshots
 
-Add screenshots of Swagger UI, optimization response, and efficient frontier visualization here.
+### Swagger UI Documentation
+
+![Swagger UI](screenshots/Screenshot%20from%202026-05-30%2019-07-34.png)
+
+### API Optimization Response
+
+![API Optimization Response](screenshots/Screenshot%20from%202026-05-30%2019-08-06.png)
+
+### Browser UI - Optimization Results
+
+![Browser UI Optimization](screenshots/Screenshot%20from%202026-05-30%2019-08-21.png)
+
+### Efficient Frontier Visualization
+
+![Efficient Frontier](screenshots/Screenshot%20from%202026-05-30%2019-08-39.png)
 
 ## Future Improvements
 
